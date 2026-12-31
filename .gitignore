@@ -1,0 +1,5 @@
+# Proprietary installer
+Live2D_Cubism_Setup_*.exe
+
+# Setup output
+cubism_editor/
